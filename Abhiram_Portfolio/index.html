@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050505" />
+  <title>Abhiram Pulicherla | 5G, Embedded IoT &amp; Full-Stack Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Abhiram Pulicherla — ECE undergraduate at SRM University AP and 5G Laboratory Intern at IIT Tirupati building embedded IoT, 5G telemetry, and full-stack systems."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Atmospheric Layers -->
+  <div class="radial-glow" aria-hidden="true"></div>
+  <div class="grid-backdrop" aria-hidden="true"></div>
+
+  <!-- Floating Glass Pill Navigation -->
+  <header class="nav-wrapper">
+    <nav class="pill-nav" aria-label="Primary navigation">
+      <a href="#home" class="nav-link active" data-section="home">Home</a>
+      <a href="#featured" class="nav-link" data-section="featured">Featured</a>
+      <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+      <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+      <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+      <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      <span class="nav-divider" aria-hidden="true"></span>
+      <a id="nav-github" href="https://github.com/" target="_blank" rel="noopener noreferrer" class="nav-github-btn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+        </svg>
+        <span>GitHub</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero" aria-label="Introduction">
+      <div class="hero-inner">
+        <p class="hero-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>
+          </svg>
+          <span id="hero-badge-text">5G SYSTEMS • EMBEDDED IOT • FULL-STACK</span>
+        </p>
+
+        <h1 class="hero-title">
+          <span id="hero-name-text">Abhiram Pulicherla</span><span class="hero-title-dot">.</span>
+        </h1>
+
+        <h2 id="hero-subtitle" class="hero-subtitle">
+          Exploring the Intersection of 5G, Hardware &amp; Real-Time Systems
+        </h2>
+
+        <p id="hero-bio" class="hero-bio">
+          ECE undergrad at SRM University – AP building end-to-end embedded IoT pipelines, 5G telemetry systems, and clean web interfaces.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            Explore Work
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/>
+            </svg>
+          </a>
+          <a href="#featured" class="btn btn-secondary">Featured Highlights</a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+        </div>
+      </div>
+
+      <a href="#featured" class="scroll-hint" aria-label="Scroll to featured work">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/>
+        </svg>
+      </a>
+    </section>
+
+    <!-- Infinite Tech Marquee -->
+    <div class="marquee-section" aria-label="Core technologies">
+      <div id="marquee-track" class="marquee-track"></div>
+    </div>
+
+    <!-- Featured Project Spotlight -->
+    <section id="featured" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-kicker">Featured System</p>
+            <h2 class="section-title">Hardware meets 5G telemetry.</h2>
+          </div>
+          <p class="section-desc">
+            Spotlight from my internship at the 5G Laboratory, Indian Institute of Technology Tirupati.
+          </p>
+        </div>
+
+        <div id="featured-card" class="card featured-card reveal"></div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section section-muted">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-kicker">Experience &amp; Education</p>
+            <h2 class="section-title">Where I've built &amp; learned.</h2>
+          </div>
+          <p class="section-desc">
+            Hands-on engineering across 5G research labs, embedded firmware, and full-stack interfaces.
+          </p>
+        </div>
+
+        <div id="experience-timeline" class="timeline"></div>
+      </div>
+    </section>
+
+    <!-- Selected Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-kicker">Selected Work</p>
+            <h2 class="section-title">Projects built to matter.</h2>
+          </div>
+          <p class="section-desc">
+            Click any card to inspect the architecture, hardware wiring, and system details.
+          </p>
+        </div>
+
+        <div id="project-filters" class="filter-bar reveal" role="group" aria-label="Filter projects by category"></div>
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-muted">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-kicker">Capabilities</p>
+            <h2 class="section-title">Tools &amp; technologies.</h2>
+          </div>
+          <p class="section-desc">
+            From microcontroller pins and serial protocols to WebSocket servers and browser dashboards.
+          </p>
+        </div>
+
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <p class="section-kicker">Get In Touch</p>
+            <h3>Let's build something meaningful.</h3>
+            <p>
+              Open to internships, embedded &amp; 5G systems research, and full-stack engineering collaborations.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <button type="button" id="copy-email-btn" class="btn btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              <span id="contact-email-label">abhiram@example.com</span>
+            </button>
+            <a id="contact-linkedin" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              LinkedIn
+            </a>
+            <a id="contact-github" href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 <span id="footer-name">Abhiram Pulicherla</span>. Built with clean HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <!-- Interactive Project Details Modal -->
+  <div id="project-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Project details">
+    <div class="modal-panel">
+      <div style="display:flex;justify-content:flex-end;margin-bottom:4px;">
+        <button type="button" id="modal-close" class="modal-close" aria-label="Close modal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="portfolio-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
