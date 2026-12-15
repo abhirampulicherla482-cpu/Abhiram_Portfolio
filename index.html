@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhiram Pulicherla | RTL Design & Embedded Systems</title>
+  <meta name="description" content="Portfolio of Abhiram Pulicherla, ECE undergraduate at SRM University – AP, working on RTL design in Verilog, embedded systems and 5G-connected hardware." />
+  <meta property="og:title" content="Abhiram Pulicherla | RTL Design & Embedded Systems" />
+  <meta property="og:description" content="Verilog RTL design, embedded systems and 5G-connected hardware projects." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0a0e17" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230a0e17'/><text x='32' y='42' font-family='Arial' font-size='26' font-weight='700' fill='%235ee6ff' text-anchor='middle'>AP</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark" id="brand-mark">AP</span>
+        <span class="brand-name" id="brand-name">Abhiram Pulicherla</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-small btn-outline nav-cta" id="nav-github" href="#" target="_blank" rel="noopener">GitHub</a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="status-pill"><span class="dot"></span><span id="open-to"></span></p>
+          <h1 class="hero-name" id="hero-name"></h1>
+          <p class="hero-role mono" id="hero-role"></p>
+          <p class="hero-tagline" id="hero-tagline"></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View projects</a>
+            <a class="btn btn-outline" id="hero-github" href="#" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+              GitHub
+            </a>
+            <a class="btn btn-outline" id="hero-linkedin" href="#" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="At a glance">
+          <div class="chip-art" aria-hidden="true">
+            <div class="chip-core mono">RTL</div>
+          </div>
+          <dl class="glance" id="glance"></dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About / focus -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow mono">01 · About</p>
+          <h2>What I work on</h2>
+        </div>
+        <div class="focus-grid" id="focus-grid"></div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow mono">02 · Experience</p>
+          <h2>Research experience</h2>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow mono">03 · Projects</p>
+          <h2>Selected projects</h2>
+          <p class="section-sub">Click any project for the design details. Code for each is on GitHub.</p>
+        </div>
+        <div class="filters" id="filters" role="tablist" aria-label="Filter projects"></div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow mono">04 · Skills</p>
+          <h2>Skills & tools</h2>
+        </div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow mono">05 · Education</p>
+          <h2>Education & certifications</h2>
+        </div>
+        <div class="edu-grid">
+          <article class="card edu-card" id="edu-card"></article>
+          <article class="card">
+            <h3 class="card-title">Certifications</h3>
+            <ul class="cert-list" id="cert-list"></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow mono">06 · Contact</p>
+        <h2>Let's talk</h2>
+        <p class="contact-text">I'm looking for internships in VLSI (RTL design and verification) and embedded systems. The fastest way to reach me is email.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" id="contact-email" href="#">Email me</a>
+          <button class="btn btn-outline" id="copy-email" type="button">Copy email</button>
+          <a class="btn btn-outline" id="contact-linkedin" href="#" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-outline" id="contact-github" href="#" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <p class="contact-email mono" id="contact-email-text"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span id="footer-name"></span>
+      <span class="mono muted" id="footer-year"></span>
+    </div>
+  </footer>
+
+  <!-- Project details dialog -->
+  <dialog class="modal" id="modal" aria-labelledby="modal-title">
+    <div class="modal-body">
+      <button class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+      <div id="modal-content"></div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
