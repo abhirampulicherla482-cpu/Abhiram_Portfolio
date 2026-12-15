@@ -5,12 +5,12 @@
 window.PORTFOLIO_DATA = {
   profile: {
     name: "Abhiram Pulicherla",
-    badge: "5G SYSTEMS • EMBEDDED IOT • FULL-STACK",
+    badge: "VLSI & RTL DESIGN • EMBEDDED IOT • 5G SYSTEMS",
     subtitle: "Exploring the Intersection of 5G, Hardware & Real-Time Systems",
-    bio: "ECE undergrad at SRM University – AP building end-to-end embedded IoT pipelines, 5G telemetry systems, and clean web interfaces.",
-    email: "abhiram@example.com", // Replace with your email
-    githubUrl: "https://github.com/", // Replace with your GitHub profile URL
-    linkedinUrl: "https://www.linkedin.com/", // Replace with your LinkedIn profile URL
+    bio: "ECE undergrad at SRM University – AP focused on VLSI, RTL design and FPGA development, with hands-on experience building embedded IoT and 5G hardware systems.",
+    email: "abhirampulicherla482@gmail.com",
+    githubUrl: "https://github.com/abhirampulicherla482-cpu",
+    linkedinUrl: "https://www.linkedin.com/in/abhiram-pulicherla-3113023a5",
   },
 
   marquee: [
@@ -81,7 +81,7 @@ window.PORTFOLIO_DATA = {
     },
   ],
 
-  categories: ["All", "5G & IoT", "Embedded", "Full Stack"],
+  categories: ["All", "5G & IoT", "Embedded"],
 
   projects: [
     {
@@ -92,8 +92,8 @@ window.PORTFOLIO_DATA = {
       shortDesc:
         "End-to-end vehicle gate authentication system linking Arduino Uno + RC522 RFID hardware to a live WebSocket dashboard over 5G.",
       tags: ["Arduino Uno", "Python", "WebSockets", "5G", "RC522", "HTML/CSS/JS"],
-      repoUrl: "../5G_Smart_RFID_Vehicle_Access_Control/README.md",
-      repoLabel: "View Local README",
+      repoUrl: "https://github.com/abhirampulicherla482-cpu/5G-Based-Smart-RFID-Vehicle-Access-Control-System",
+      repoLabel: "View on GitHub",
       details: {
         overview:
           "Developed during an internship at the 5G Laboratory, IIT Tirupati under Dr. Sarvendranath Rimalapudi. The system authenticates vehicles via RFID tags in real time, triggers local hardware feedback, and streams gate events over a 5G-connected Raspberry Pi WebSocket server to a live monitoring UI.",
@@ -111,55 +111,39 @@ window.PORTFOLIO_DATA = {
       },
     },
     {
-      id: "embedded-telemetry-template",
-      title: "Edge Sensor Telemetry Node (Sample Slot)",
+      id: "smart-motor-monitor",
+      title: "IoT Fault Detection System for DC Motors",
       category: "Embedded",
-      year: "Template",
+      year: "2026",
       shortDesc:
-        "Customizable project card — swap this with another microcontroller, PCB, or signal-processing project in portfolio-data.js.",
-      tags: ["Embedded C", "UART / I2C", "Telemetry", "Template"],
-      repoUrl: "https://github.com/",
-      repoLabel: "Add Repo Link",
+        "ESP32-based motor health monitor measuring current, vibration and temperature, with threshold-based fault detection and a live Firebase dashboard.",
+      tags: ["ESP32", "INA219", "MPU6050", "DHT11", "Firebase", "Blynk"],
+      repoUrl: "https://github.com/abhirampulicherla482-cpu/-IoT-based-system-for-monitoring-and-detecting-faults-in-DC-motors.",
+      repoLabel: "View on GitHub",
       details: {
         overview:
-          "This is a sample slot styled like venkatkolasani.in's project cards. Open `portfolio-data.js` inside `Abhiram_Portfolio/` to replace it with your own project title, summary, architecture notes, and GitHub URL.",
+          "A predictive maintenance prototype that continuously monitors a DC motor's electrical, mechanical and thermal condition, flags abnormal operation, and lets the user control the motor, fan and buzzer remotely.",
         highlights: [
-          "Edit the `projects` array in `portfolio-data.js` to add or remove cards",
-          "Category pills (`5G & IoT`, `Embedded`, `Full Stack`) filter automatically",
-          "Clicking any card opens this architecture & highlights modal",
+          "INA219 for voltage, current and power; MPU6050 for vibration; DHT11 for temperature and humidity",
+          "Threshold-based fault detection with a computed Motor Health Index",
+          "Real-time data through Firebase Realtime Database and Blynk alerts",
+          "Web dashboard with live readings, history charts and English, Telugu and Hindi support",
         ],
         architecture: [
-          "Data Source: `Abhiram_Portfolio/portfolio-data.js`",
-          "Renderer & Modal Logic: `Abhiram_Portfolio/app.js`",
-        ],
-      },
-    },
-    {
-      id: "fullstack-ui-template",
-      title: "Interactive Web Dashboard (Sample Slot)",
-      category: "Full Stack",
-      year: "Template",
-      shortDesc:
-        "Customizable project card — replace with your web app, REST/WebSocket tool, or hackathon build in portfolio-data.js.",
-      tags: ["JavaScript", "WebSockets", "UI Design", "Template"],
-      repoUrl: "https://github.com/",
-      repoLabel: "Add Repo Link",
-      details: {
-        overview:
-          "Placeholder card demonstrating the multi-column project grid and category filtering. Update `portfolio-data.js` with your real repositories and demos.",
-        highlights: [
-          "Zero-build static setup: works directly by opening `index.html`",
-          "Responsive 2-column grid matching the dark monochrome aesthetic",
-        ],
-        architecture: [
-          "HTML Shell: `Abhiram_Portfolio/index.html`",
-          "Theme & Grid CSS: `Abhiram_Portfolio/styles.css`",
+          "Firmware: `SmartMotor_Firmware.ino` (ESP32)",
+          "Cloud: Firebase Realtime Database",
+          "Web Dashboard: `index.html`, `script.js`, `style.css`",
         ],
       },
     },
   ],
 
   skills: [
+    {
+      group: "VLSI & Digital Design",
+      icon: "cpu",
+      items: ["Verilog HDL", "SystemVerilog", "Xilinx Vivado", "Cadence", "Digital Logic Design", "RTL Simulation"],
+    },
     {
       group: "Embedded & Hardware",
       icon: "cpu",
