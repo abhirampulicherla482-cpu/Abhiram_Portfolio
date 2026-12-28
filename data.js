@@ -82,6 +82,30 @@ window.PORTFOLIO = {
       },
     },
     {
+      id: "async-fifo",
+      title: "Asynchronous FIFO with UVM Verification",
+      categories: ["VLSI / RTL"],
+      badge: "SystemVerilog · UVM",
+      featured: true,
+      summary:
+        "An 8 x 8-bit FIFO that moves data safely between two unrelated clocks, checked with a self-checking testbench and a UVM testbench, then synthesized for an FPGA.",
+      tags: ["Verilog HDL", "SystemVerilog", "UVM", "Clock Domain Crossing", "Questa", "Yosys"],
+      links: [],
+      details: {
+        overview:
+          "Dual-clock FIFO with 4-bit Gray-code pointers, a two flip-flop synchronizer in each direction, and a reset that starts immediately and ends in step with each clock.",
+        highlights: [
+          "Self-checking testbench in Icarus Verilog: 531,484 checks and 0 errors across six clock pairs",
+          "UVM 1.2 testbench in Questa: two agents, queue-based scoreboard, 5 assertions and 0 UVM errors",
+          "100% functional coverage on both the write and read side",
+          "Lattice iCE40 HX8K, worst of 10 place-and-route runs: 138.48 MHz write clock and 160.77 MHz read clock (tool estimate)",
+          "Size: 106 flip-flops and 79 LUTs",
+        ],
+        image: "assets/async-fifo-block-diagram.png",
+        imageAlt: "Block diagram of the asynchronous FIFO",
+      },
+    },
+    {
       id: "rfid-5g",
       title: "5G-Based Smart RFID Vehicle Access Control System",
       categories: ["5G & IoT", "Embedded"],
