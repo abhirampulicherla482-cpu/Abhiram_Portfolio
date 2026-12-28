@@ -90,7 +90,9 @@ window.PORTFOLIO = {
       summary:
         "An 8 x 8-bit FIFO that moves data safely between two unrelated clocks, checked with a self-checking testbench and a UVM testbench, then synthesized for an FPGA.",
       tags: ["Verilog HDL", "SystemVerilog", "UVM", "Clock Domain Crossing", "Questa", "Yosys"],
-      links: [],
+      links: [
+        { label: "View code on GitHub", url: "https://github.com/abhirampulicherla482-cpu/async-fifo", primary: true },
+      ],
       details: {
         overview:
           "Dual-clock FIFO with 4-bit Gray-code pointers, a two flip-flop synchronizer in each direction, and a reset that starts immediately and ends in step with each clock.",
